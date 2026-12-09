@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perpustakaan Institut Pemerintahan Dalam Negeri (IPDN)</title>
+    <!-- Mengambil Font Modern dari Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Mengambil Ikon dari Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Bar Informasi -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <span><i class="fa-solid fa-clock"></i> Jam Layanan: Senin - Jumat (08.00 - 16.00 WIB)</span>
+            <span><i class="fa-solid fa-envelope"></i> perpustakaan@ipdn.ac.id</span>
+        </div>
+    </div>
+
+    <!-- Header & Navigasi -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="brand">
+                <img src="logo.jpg" alt="Logo Perpustakaan IPDN" class="brand-logo">
+                <div class="brand-text">
+                    <h1>PERPUSTAKAAN</h1>
+                    <p>INSTITUT PEMERINTAHAN DALAM NEGERI</p>
+                </div>
+            </a>
+            <nav class="nav-links">
+                <a href="#beranda" class="active">Beranda</a>
+                <a href="#profil">Profil</a>
+                <a href="#layanan">Layanan</a>
+                <a href="#koleksi">Koleksi Digital</a>
+                <a href="#kontak" class="btn-nav">E-Catalog (OPAC)</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section dengan Gambar Gedung -->
+    <section id="beranda" class="hero">
+        <div class="hero-overlay"></div>
+        <img src="img/gedung-ipdn.jpg" alt="Gedung Perpustakaan IPDN" class="hero-bg">
+        
+        <div class="container hero-content">
+            <span class="badge">Kementerian Dalam Negeri Republik Indonesia</span>
+            <h2>Pusat Literasi & Inovasi Ilmu Pemerintahan</h2>
+            <p>Menyediakan akses literatur akademik, repositori karya ilmiah praja, jurnal pemerintahan, dan layanan informasi terpadu berbasis digital.</p>
+            
+            <!-- Kotak Pencarian Katalog -->
+            <div class="search-box">
+                <input type="text" placeholder="Cari judul buku, nama pengarang, skripsi praja, atau subjek...">
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i> Cari Koleksi</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistik Singkat -->
+    <section class="stats-section">
+        <div class="container stats-grid">
+            <div class="stat-card">
+                <i class="fa-solid fa-book"></i>
+                <h3>45.000+</h3>
+                <p>Koleksi Buku Cetak</p>
+            </div>
+            <div class="stat-card">
+                <i class="fa-solid fa-tablet-screen-button"></i>
+                <h3>12.500+</h3>
+                <p>E-Book & E-Journal</p>
+            </div>
+            <div class="stat-card">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <h3>8.200+</h3>
+                <p>Repositori Karya Praja</p>
+            </div>
+            <div class="stat-card">
+                <i class="fa-solid fa-users"></i>
+                <h3>5.000+</h3>
+                <p>Anggota Aktif</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profil & Gambar Gedung -->
+    <section id="profil" class="about-section">
+        <div class="container about-grid">
+            <div class="about-image">
+                <img src="gedung.jpg" alt="Gedung Perpustakaan IPDN">
+                <div class="image-accent"></div>
+            </div>
+            <div class="about-text">
+                <span class="section-subtitle">TENTANG KAMI</span>
+                <h2>Jantung Akademik Civitas Akademika IPDN</h2>
+                <p>Perpustakaan Institut Pemerintahan Dalam Negeri (IPDN) berperan strategis dalam mendukung Tri Dharma Perguruan Tinggi melalui penyediaan sumber informasi mutakhir di bidang ilmu pemerintahan, kebijakan publik, manajemen pembangunan, dan keuangan daerah.</p>
+                <ul class="about-list">
+                    <li><i class="fa-solid fa-circle-check"></i> Ruang baca modern yang nyaman dan ber-AC</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Akses digital ke database jurnal nasional & internasional</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Sistem sirkulasi peminjaman mandiri terintegrasi</li>
+                </ul>
+                <a href="#layanan" class="btn-primary">Jelajahi Layanan Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan Utama -->
+    <section id="layanan" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">FASILITAS & LAYANAN</span>
+                <h2>Layanan Unggulan Perpustakaan</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon-box"><i class="fa-solid fa-book-open-reader"></i></div>
+                    <h3>Layanan Sirkulasi</h3>
+                    <p>Peminjaman, pengembalian, dan perpanjangan koleksi buku teks bagi Praja, Dosen, dan Tenaga Kependidikan.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box"><i class="fa-solid fa-laptop-file"></i></div>
+                    <h3>Digital Repository</h3>
+                    <p>Akses terbuka untuk laporan akhir, skripsi, tesis, dan disertasi lulusan IPDN secara daring.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                    <h3>Layanan Referensi</h3>
+                    <p>Bantuan penelusuran literatur, cek kemiripan naskah (Turnitin), dan bimbingan literasi informasi.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box"><i class="fa-solid fa-wifi"></i></div>
+                    <h3>Ruang Diskusi & Co-Working</h3>
+                    <p>Area kolaborasi belajar kelompok yang dilengkapi akses internet berkecepatan tinggi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Koleksi Terbaru -->
+    <section id="koleksi" class="books-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">KATALOG TERBARU</span>
+                <h2>Rekomendasi Koleksi Pilihan</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="books-grid">
+                <div class="book-card">
+                    <div class="book-cover navy-cover">
+                        <span>ILMU PEMERINTAHAN</span>
+                    </div>
+                    <div class="book-info">
+                        <h4>Reformasi Birokrasi & Tata Kelola Pemerintahan Modern</h4>
+                        <p class="author">Prof. Dr. H. Murtir Jeddawi</p>
+                        <span class="status available">Tersedia di Rak A-12</span>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <div class="book-cover sky-cover">
+                        <span>KEBIJAKAN PUBLIK</span>
+                    </div>
+                    <div class="book-info">
+                        <h4>Analisis Kebijakan Publik: Konsep dan Aplikasi Daerah</h4>
+                        <p class="author">Dr. Riant Nugroho</p>
+                        <span class="status available">Tersedia di Rak B-04</span>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <div class="book-cover navy-cover">
+                        <span>KEUANGAN DAERAH</span>
+                    </div>
+                    <div class="book-info">
+                        <h4>Manajemen Keuangan Daerah Era Otonomi Khusus</h4>
+                        <p class="author">Prof. Dr. Mardiasmo</p>
+                        <span class="status available">Tersedia di Rak C-09</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="kontak" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <div class="footer-brand">
+                    <img src="logo.jpg" alt="Logo IPDN">
+                    <div>
+                        <h3>PERPUSTAKAAN IPDN</h3>
+                        <p>Kementerian Dalam Negeri RI</p>
+                    </div>
+                </div>
+                <p class="footer-desc">Mewujudkan perpustakaan perguruan tinggi kepamongprajaan yang unggul, modern, dan berbasis teknologi informasi.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Tautan Cepat</h4>
+                <ul>
+                    <li><a href="#beranda">Beranda</a></li>
+                    <li><a href="#profil">Profil Perpustakaan</a></li>
+                    <li><a href="#layanan">Layanan Akademik</a></li>
+                    <li><a href="#koleksi">Katalog OPAC</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Hubungi Kami</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Jl. Ir. Soekarno KM. 20, Jatinangor, Kab. Sumedang, Jawa Barat 45363</p>
+                <p><i class="fa-solid fa-phone"></i> (022) 7798252</p>
+                <p><i class="fa-solid fa-globe"></i> www.perpustakaan.ipdn.ac.id</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Perpustakaan Institut Pemerintahan Dalam Negeri (IPDN). Hak Cipta Dilindungi.
+			Muhammad Rafly Asyuri 2311050065</p>
+        </div>
+    </footer>
+
+</body>
+</html>
